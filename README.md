@@ -2,9 +2,7 @@
 
 <h1>Hi there, I'm Krish Sharma 👋</h1>
 
-<a href="https://github.com/KRISH3567">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=AI+%26+Agentic+Systems+Engineer;Generative+AI+%26+LLM+Orchestration;Data+Scientist+%26+Analytics+Builder;Backend+Architect+(Python+%2F+FastAPI)" alt="Typing SVG" />
-</a>
+<p><strong>AI &amp; Agentic Systems · Generative AI · Data Science &amp; Analytics · Backend Engineering</strong></p>
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=KRISH3567&label=Profile+views&color=0e75b6&style=flat" alt="Profile views" />
@@ -84,18 +82,7 @@
 
 <br />
 
-<table>
-  <tr>
-    <td align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KRISH3567&theme=tokyonight" alt="Krish Sharma GitHub Stats" />
-    </td>
-    <td align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KRISH3567&theme=tokyonight" alt="Top Languages by Repo" />
-    </td>
-  </tr>
-</table>
-
-<img src="https://streak-stats.demolab.com?user=KRISH3567&theme=tokyonight" alt="Krish Sharma GitHub Streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KRISH3567&theme=tokyonight" alt="Krish Sharma GitHub Stats" />
 
 </div>
 
