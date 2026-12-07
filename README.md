@@ -77,9 +77,9 @@
 
 | Project | Domain | Summary | Links |
 | :--- | :--- | :--- | :--- |
-| **[RescueByte](https://github.com/KRISH3567/RescueByte)** | AI · Backend · Geospatial | Uses Google Gemini AI for food safety assessment, enabling small shops and hotels to sell surplus at fair prices or donate free to NGOs within 5 km. | [Code](https://github.com/KRISH3567/RescueByte) · [Live](https://rescuebyte.onrender.com) |
-| **[VOICEGUARD-AI](https://github.com/KRISH3567/VOICEGUARD-AI)** | AI Forensics · Security | Real-time audio deepfake &amp; voice clone detection platform with dual-engine AI forensics, scam heuristics, and cryptographic verification reports. | [Code](https://github.com/KRISH3567/VOICEGUARD-AI) · [Live](https://krish3567.github.io/VOICEGUARD-AI/) |
-| **[Kessler Motorcars](https://github.com/KRISH3567/kessler-motorcars)** | TypeScript · Frontend | Munich private-client luxury automotive showcase engineered in TypeScript. | [Code](https://github.com/KRISH3567/kessler-motorcars) · [Live](https://krish3567.github.io/kessler-motorcars/) |
+| **[SIH Academia–Industry Portal](https://github.com/KRISH3567/SIH-Academia-Industry-Collaboration-Portal)** | Full-Stack Web | Collaboration platform connecting academic programs and industry workflows. | [Code](https://github.com/KRISH3567/SIH-Academia-Industry-Collaboration-Portal)<br>[Live](https://sih-academia-industry-collaboration.vercel.app) |
+| **[RescueByte](https://github.com/KRISH3567/RescueByte)** | AI, Backend, Geospatial | Uses Google Gemini AI for food safety assessment, enabling small shops and hotels to sell surplus at fair prices or donate free to NGOs within 5 km. | [Code](https://github.com/KRISH3567/RescueByte)<br>[Live](https://rescuebyte.onrender.com) |
+| **[VOICEGUARD-AI](https://github.com/KRISH3567/VOICEGUARD-AI)** | AI Forensics, Security | Real-time audio deepfake &amp; voice clone detection platform with dual-engine AI forensics, scam heuristics, and cryptographic verification reports. | [Code](https://github.com/KRISH3567/VOICEGUARD-AI)<br>[Live](https://krish3567.github.io/VOICEGUARD-AI/) |
 
 ---
 
