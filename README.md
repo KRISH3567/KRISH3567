@@ -2,14 +2,14 @@
 
 <h1>Hi there, I'm Krish Sharma 👋</h1>
 
-<p><strong>AI &amp; Agentic Systems · Generative AI · Data Science &amp; Analytics · Backend Engineering</strong></p>
+<p><strong>AI &amp; Agentic Systems · RAG &amp; LangGraph · Data Science · Backend · C++ &amp; DSA</strong></p>
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=KRISH3567&label=Profile+views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
 <p>
-  B.Tech in Computer Science &amp; Engineering (<strong>Data Science &amp; AI</strong>) — building autonomous AI agents, applied ML pipelines, data analytics workflows, and production Python backends.
+  B.Tech in Computer Science &amp; Engineering (<strong>Data Science &amp; AI</strong>) — building autonomous AI agents with LangGraph &amp; RAG, applied ML pipelines, backend systems in Python, and DSA foundations in C++.
 </p>
 
 </div>
@@ -18,21 +18,23 @@
 
 ### What I Build
 
-- **Agentic & Generative AI:** Multi-step LLM workflows, tool-calling agents, structured output pipelines, retrieval systems, and multimodal inference with Gemini, Claude, and LangChain/LangGraph.
+- **Agentic & Generative AI:** Multi-step LLM orchestration with **LangGraph** and LangChain, **RAG** (Retrieval-Augmented Generation) pipelines, tool-calling agents, structured output workflows, and multimodal inference with Gemini and Claude.
 - **Data Science & Analytics:** Exploratory data analysis, feature engineering, predictive modeling, evaluation metrics, and decision-ready visual reporting in Python.
 - **Backend Architecture:** Async REST APIs with FastAPI, relational schemas in PostgreSQL &amp; MySQL via SQLAlchemy, caching with Redis, containerized deployments, and automated Pytest verification.
+- **C++ & DSA:** Algorithmic problem solving and core data structures &amp; algorithms in **C++** and Python.
 - **Shipped AI &amp; Web Products:** From AI-verified food safety &amp; geospatial rescue ([RescueByte](https://rescuebyte.onrender.com)) to real-time audio deepfake forensics ([VOICEGUARD-AI](https://krish3567.github.io/VOICEGUARD-AI/)).
 
 ---
 
 ### Core Stack
 
-#### Agentic AI, GenAI & ML
+#### Agentic AI, GenAI & RAG
 <p>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/RAG-4F46E5?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
   <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
   <img src="https://img.shields.io/badge/Anthropic_Claude-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic Claude" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
   <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
 </p>
@@ -47,8 +49,10 @@
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
 </p>
 
-#### Backend, Data Storage & Delivery
+#### Languages, DSA & Backend
 <p>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/DSA-1E293B?style=for-the-badge&logo=thealgorithms&logoColor=white" alt="DSA" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
