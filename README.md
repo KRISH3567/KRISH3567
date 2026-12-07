@@ -12,6 +12,12 @@
   B.Tech in Computer Science &amp; Engineering (<strong>Data Science &amp; AI</strong>) — building autonomous AI agents with LangGraph &amp; RAG, applied ML pipelines, backend systems in Python, and DSA foundations in C++.
 </p>
 
+<p>
+  <a href="https://www.linkedin.com/in/krish-sharma-5396663b0">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
+
 </div>
 
 ---
@@ -92,5 +98,5 @@
 ---
 
 <div align="center">
-  <sub>Open to AI Engineering, Agentic Systems, Data Science &amp; Backend Engineering roles and collaborations · <a href="https://github.com/KRISH3567?tab=repositories">Explore all repositories</a></sub>
+  <sub>Open to AI Engineering, Agentic Systems, Data Science &amp; Backend Engineering roles and collaborations · <a href="https://www.linkedin.com/in/krish-sharma-5396663b0">LinkedIn</a> · <a href="https://github.com/KRISH3567?tab=repositories">Explore all repositories</a></sub>
 </div>
