@@ -2,7 +2,7 @@
 
 <h1>Hi there, I'm Krish Sharma 👋</h1>
 
-<p><strong>Python · AI &amp; GenAI · Agentic Systems · RAG &amp; LangGraph · Data Science · Backend · C++ &amp; DSA</strong></p>
+<p><strong>Python | AI &amp; GenAI | Agentic Systems | RAG &amp; LangGraph | Data Science | Backend | C++ &amp; DSA</strong></p>
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=KRISH3567&label=Profile+views&color=0e75b6&style=flat" alt="Profile views" />
